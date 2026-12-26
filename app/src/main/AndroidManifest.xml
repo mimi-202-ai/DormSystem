@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="DormSystem"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DormSystem">
+
+        <activity
+            android:name=".ui.login.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.student.StudentHomeActivity" />
+        <activity android:name=".ui.manager.ManagerHomeActivity" />
+        <activity android:name=".ui.admin.AdminHomeActivity" />
+
+        <activity android:name=".ui.student.RepairSubmitActivity" />
+        <activity android:name=".ui.student.TransferApplyActivity" />
+        <activity android:name=".ui.common.RepairListActivity" />
+        <activity android:name=".ui.common.RepairDetailActivity" />
+        <activity android:name=".ui.common.TransferAuditActivity" />
+        <activity android:name=".ui.common.ChangePwdActivity" />
+        <activity android:name=".ui.common.BillListActivity" />
+
+        <activity android:name=".ui.admin.RoomListActivity" />
+        <activity android:name=".ui.admin.RoomEditActivity" />
+        <activity android:name=".ui.admin.BedAllotActivity" />
+
+        <activity android:name=".ui.manager.MeterInputActivity" />
+
+    </application>
+
+</manifest>
